@@ -128,21 +128,8 @@
     });
   }
 
-  /* ---------- Feed page guard ---------- */
-  var logoutBtn = document.getElementById("logout-btn");
-  if (logoutBtn) {
-    var user = currentUser();
-    if (!user) {
-      window.location.href = "index.html";
-      return;
-    }
-    document.getElementById("welcome").textContent =
-      "Logged in as " + user.first + " " + user.last;
-    logoutBtn.addEventListener("click", function () {
-      localStorage.removeItem(SESSION_KEY);
-      window.location.href = "index.html";
-    });
-  }
+  /* Feed page: the login guard and logout are handled in js/feed.js,
+     so nothing to do here — no #welcome element exists on any page. */
 
   seedDemo();
   window.ConnectlyAuth = { users: users, currentUser: currentUser, write: write, read: read, POSTS_KEY: POSTS_KEY };
