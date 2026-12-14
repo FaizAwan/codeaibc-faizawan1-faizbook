@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign up for Connectly</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="page-signup">
+
+  <main class="signup-wrap">
+    <section class="signup-card">
+      <h1>Create a new account</h1>
+      <p class="signup-sub">It's quick and easy. All fields are required.</p>
+
+      <form id="signup-form" novalidate>
+        <div class="field-row">
+          <div class="field">
+            <label for="su-first">First name</label>
+            <input type="text" id="su-first" required autocomplete="given-name" />
+          </div>
+          <div class="field">
+            <label for="su-last">Surname</label>
+            <input type="text" id="su-last" required autocomplete="family-name" />
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="su-email">Mobile number or email address</label>
+          <input type="text" id="su-email" required autocomplete="email" />
+        </div>
+
+        <div class="field">
+          <label for="su-pass">New password</label>
+          <input type="password" id="su-pass" required minlength="6" autocomplete="new-password" />
+          <p class="hint">At least 6 characters.</p>
+        </div>
+
+        <div class="field">
+          <label for="su-dob">Date of birth</label>
+          <input type="date" id="su-dob" required />
+        </div>
+
+        <fieldset class="field">
+          <legend>Gender</legend>
+          <div class="radio-row">
+            <label><input type="radio" name="gender" value="Female" required /> Female</label>
+            <label><input type="radio" name="gender" value="Male" /> Male</label>
+            <label><input type="radio" name="gender" value="Custom" /> Custom</label>
+          </div>
+        </fieldset>
+
+        <p id="signup-error" class="form-error" hidden></p>
+
+        <button type="submit" class="btn btn-success btn-block">Sign up</button>
+      </form>
+
+      <p class="signup-alt"><a href="index.html">I already have an account</a></p>
+    </section>
+  </main>
+
+  <script src="js/auth.js"></script>
+</body>
+</html>

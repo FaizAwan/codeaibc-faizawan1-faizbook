@@ -1,2 +1,5 @@
-# codeaibc-faizawan1-faizbook
-faizbook by faiz
+# faizbook
+
+Built by **faiz** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/faizawan1/faizbook/

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Connectly – log in or sign up</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="page-login">
+
+  <main class="login-wrap">
+    <section class="login-hero">
+      <h1 class="brand">connectly</h1>
+      <p class="tagline">Connect with friends, family and people you know. Share photos, send messages and get updates.</p>
+    </section>
+
+    <section class="login-card" aria-label="Log in">
+      <form id="login-form" novalidate>
+        <div class="field">
+          <label for="login-email" class="sr-only">Email address or mobile number</label>
+          <input type="text" id="login-email" name="email" placeholder="Email address or mobile number" autocomplete="username" required />
+        </div>
+        <div class="field">
+          <label for="login-pass" class="sr-only">Password</label>
+          <input type="password" id="login-pass" name="password" placeholder="Password" autocomplete="current-password" required />
+        </div>
+        <p id="login-error" class="form-error" hidden></p>
+        <button type="submit" class="btn btn-primary btn-block">Log in</button>
+        <a href="#" id="forgot-link" class="forgot-link">Forgotten password?</a>
+        <div class="divider" role="separator"></div>
+        <a href="signup.html" class="btn btn-success btn-center">Create new account</a>
+      </form>
+      <p class="card-note"><strong>Celebrity page or brand?</strong> Create a page instead — coming soon.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <nav aria-label="Footer">
+      <ul class="footer-links">
+        <li><a href="#">Sign up</a></li>
+        <li><a href="#">Log in</a></li>
+        <li><a href="#">Messenger</a></li>
+        <li><a href="#">Video</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Developers</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms</a></li>
+        <li><a href="#">Help</a></li>
+      </ul>
+    </nav>
+    <p class="footer-meta">Connectly Demo © 2026 — a learning project, not a real social network.</p>
+  </footer>
+
+  <script src="js/auth.js"></script>
+</body>
+</html>
